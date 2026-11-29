@@ -39,15 +39,19 @@
       "url": "https://squinted.co.uk",
       "logo": "https://squinted.co.uk/assets/logo.png",
       "description": "The UK's dedicated peer-to-peer marketplace for buying, selling, and re-lensing pre-owned prescription glasses, designer frames, and sunglasses.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
       "knowsAbout": [
         "Pre-Owned Eyewear Marketplace",
         "Second-Hand Prescription Glasses",
         "Designer Spectacle Frames",
-        "Eyewear Reglazing & Lens Replacement"
+        "Eyewear Reglazing & Lens Replacement",
       ],
       "sameAs": [
         "https://find-and-update.company-information.service.gov.uk/company/16937508",
-        "https://www.instagram.com/squinted2026?utm_source=qr&obrf=YWM3NDliOGRtaDkz",
+        "https://www.instagram.com/squinted2026",
         "https://www.facebook.com/Squinted1"
       ]
     },
@@ -135,7 +139,6 @@
   ]
 }
 </script>
-</head>
 
 <body class="bg-plasterPink text-charcoal font-sans antialiased selection:bg-sageGreen selection:text-white">
 
@@ -162,11 +165,11 @@
                 <a href="#benefits" class="hover:text-sageGreen transition">Benefits</a>
             </nav>
 
-            <!-- Actions Container (Get App Button + Mobile Toggle) -->
+            <!-- Actions Container (Waitlist Button + Mobile Toggle) -->
             <div class="flex items-center gap-2">
                 <a href="#download"
                     class="bg-sageGreen text-white px-4 md:px-5 py-2.5 rounded-full font-semibold shadow-sm hover:bg-charcoal transition duration-300 text-xs md:text-sm whitespace-nowrap">
-                    Get the App
+                    Join Waitlist
                 </a>
 
                 <!-- Mobile Hamburger Toggle Button -->
@@ -226,47 +229,27 @@
 
                     <div class="space-y-4">
                         <div class="space-y-1">
-                            <p class="text-xs font-bold text-sageGreen uppercase tracking-wider">Now Live in the UK
+                            <p class="text-xs font-bold text-sageGreen uppercase tracking-wider">Arriving Soon in the UK
                             </p>
                             <p class="text-sm font-bold text-charcoal leading-tight">
                                 Whether you're clearing out your collection or hunting for your next perfect pair,
-                                download the Squinted app today on iOS and Android.
+                                get early access to our soon-to-be-launched app.
                             </p>
                         </div>
 
-                        <!-- App Store & Google Play Buttons -->
-                        <div class="flex flex-col sm:flex-row gap-3 pt-1">
-                            <!-- Apple App Store -->
-                            <a href="https://apps.apple.com/gb/app/squinted/id6789582674" target="_blank" rel="noopener noreferrer"
-                                class="flex items-center justify-center sm:justify-start gap-3 bg-charcoal text-white px-5 py-3 rounded-2xl shadow-md hover:bg-sageGreen transition duration-300">
-                                <svg class="w-7 h-7 fill-current shrink-0" viewBox="0 0 24 24">
-                                    <path
-                                        d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.14 1.85-1.01 2.95 1.08.08 2.16-.52 2.83-1.33z" />
-                                </svg>
-                                <div class="text-left leading-tight">
-                                    <span class="block text-[10px] uppercase tracking-wider text-white/80">Download on
-                                        the</span>
-                                    <span class="block text-sm font-bold">App Store</span>
-                                </div>
-                            </a>
+                        <form action="https://formspree.io/f/xqeoeepe" method="POST"
+                            class="flex flex-col sm:flex-row gap-3 max-w-md">
+                            <input type="email" name="email" placeholder="Enter your email address" required
+                                class="px-5 py-3.5 rounded-full border border-sageGreen/20 bg-white text-sm focus:outline-none focus:border-sageGreen w-full shadow-sm placeholder:text-stone-400 text-charcoal" />
+                            <button type="submit"
+                                class="bg-sageGreen text-white px-8 py-3.5 rounded-full font-semibold shadow-md hover:bg-charcoal transition duration-300 text-sm whitespace-nowrap">
+                                Join the Waitlist
+                            </button>
+                        </form>
 
-                            <!-- Google Play Store -->
-                            <a href="https://play.google.com/store/apps/details?id=com.squinted.app" target="_blank" rel="noopener noreferrer"
-                                class="flex items-center justify-center sm:justify-start gap-3 bg-charcoal text-white px-5 py-3 rounded-2xl shadow-md hover:bg-sageGreen transition duration-300">
-                                <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24">
-                                    <path
-                                        d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z" />
-                                </svg>
-                                <div class="text-left leading-tight">
-                                    <span class="block text-[10px] uppercase tracking-wider text-white/80">Get it
-                                        on</span>
-                                    <span class="block text-sm font-bold">Google Play</span>
-                                </div>
-                            </a>
-                        </div>
-
-                        <p class="text-xs text-stone-500 font-medium">
-                            Free to download for iPhone &amp; Android across the UK.
+                        <p class="text-xs text-stone-400 font-medium max-w-xs">
+                            Join our growing community of eyewear enthusiasts. No spam. Just launch priority and
+                            exclusive updates.
                         </p>
                     </div>
                 </div>
@@ -314,10 +297,8 @@
                     <p class="font-bold text-charcoal">We’re not opticians.</p>
                     <p>
                         We’re not here to test your eyes, prescribe your lenses or tell you which frames suit you.
-                    </p>
                     <p>
                         Squinted is a marketplace for previously owned glasses frames.
-                    </p>
                     <p>
                         A place to buy and sell frames that have lots of life left in them —
                         giving fantastic frames a second chance to be loved in a more affordable way.
@@ -368,7 +349,7 @@
                         <div
                             class="w-12 h-12 rounded-full bg-plasterPink flex items-center justify-center font-bold text-sageGreen">
                             2</div>
-                        <h3 class="text-xl font-bold mb-2">Live AR Try-On &amp; Perfect Match Alerts</h3>
+                        <h3 class="text-xl font-bold mb-2">Live AR Try-On & Perfect Match Alerts</h3>
                         <p class="text-charcoal/70 text-sm md:text-base">Browse the marketplace and virtually test out
                             frames on your own face in real-time with our <strong>AR Try-On</strong>.
                         </p>
@@ -445,7 +426,6 @@
                         Designer Frames</a> for
                     more info.
                 </div>
-            </div>
         </section>
 
         <!-- ⚖️ SECTION 4: THE BENEFITS GRID -->
@@ -502,7 +482,7 @@
                         <li class="flex gap-4">
                             <span class="text-sageGreen text-xl font-bold">✔</span>
                             <div>
-                                <h4 class="font-bold text-lg">Declutter &amp; Earn</h4>
+                                <h4 class="font-bold text-lg">Declutter & Earn</h4>
                                 <p class="text-charcoal/70 text-sm">Turn the unused prescription glasses sitting in your
                                     drawers into quick, extra income.</p>
                             </div>
@@ -520,108 +500,27 @@
             </div>
         </section>
 
-        <!-- 🎯 SECTION 5: FOOTER PRE-CTA (LOGO SPECTACLE QR HUB) -->
+        <!-- 🎯 SECTION 5: FOOTER PRE-CTA (PRE-LAUNCH WAITLIST HUB) -->
         <section id="download" class="bg-sageGreen text-white py-20 px-6">
-            <div class="max-w-4xl mx-auto text-center space-y-6">
+            <div class="max-w-2xl mx-auto text-center space-y-6">
                 <h2 class="text-3xl md:text-5xl font-black uppercase tracking-tight">Join the Eyewear Reload</h2>
                 <p class="text-base md:text-lg text-white/90 max-w-xl mx-auto">
-                    Squinted is now live in the UK. Scan a lens or tap below to download the app on iOS or Android.
+                    Squinted is arriving soon. Secure your spot on the waitlist today to get exclusive launch updates
+                    and early marketplace access.
                 </p>
 
-                <!-- 👓 CUSTOM SQUINTED LOGO SPECTACLE FRAME -->
-                <div class="pt-4 pb-2 flex flex-col items-center">
-                    <div class="relative w-full max-w-[700px] aspect-[760/265] select-none">
-
-                        <!-- Custom SVG Spectacle Frame (Wider/flatter bridge + vertical outer corners) -->
-                        <svg viewBox="0 0 760 265" class="w-full h-full drop-shadow-2xl" fill="none"
-                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                            <!-- Outer Acetate Frame Silhouette -->
-                            <path d="M 380 68
-                                     C 404 68, 422 71, 432 76
-                                     C 452 44, 496 34, 554 34
-                                     C 614 34, 676 40, 722 48
-                                     C 725 49, 726 51, 726 54
-                                     L 726 72
-                                     C 726 75, 725 77, 722 79
-                                     C 710 86, 702 93, 698 106
-                                     C 690 150, 680 198, 646 225
-                                     C 614 248, 502 248, 462 230
-                                     C 430 216, 424 176, 418 134
-                                     C 414 106, 404 100, 380 100
-                                     C 356 100, 346 106, 342 134
-                                     C 336 176, 330 216, 298 230
-                                     C 258 248, 146 248, 114 225
-                                     C 80 198, 70 150, 62 106
-                                     C 58 93, 50 86, 38 79
-                                     C 35 77, 34 75, 34 72
-                                     L 34 54
-                                     C 34 51, 35 49, 38 48
-                                     C 84 40, 146 34, 206 34
-                                     C 264 34, 308 44, 328 76
-                                     C 338 71, 356 68, 380 68 Z" fill="#2d312e" />
-
-                            <!-- Left & Right Lug Rivets -->
-                            <ellipse cx="58" cy="63" rx="5.5" ry="3.5" fill="#f3ece7" />
-                            <ellipse cx="702" cy="63" rx="5.5" ry="3.5" fill="#f3ece7" />
-
-                            <!-- Left Lens Cutout -->
-                            <path d="M 206 50
-                                     C 262 50, 308 58, 316 86
-                                     C 322 112, 318 166, 296 196
-                                     C 276 220, 140 220, 118 196
-                                     C 94 168, 90 112, 98 84
-                                     C 106 58, 150 50, 206 50 Z" fill="#ffffff" />
-
-                            <!-- Right Lens Cutout -->
-                            <path d="M 554 50
-                                     C 610 50, 654 58, 662 84
-                                     C 670 112, 666 168, 642 196
-                                     C 620 220, 484 220, 464 196
-                                     C 442 166, 438 112, 444 86
-                                     C 452 58, 498 50, 554 50 Z" fill="#ffffff" />
-                        </svg>
-
-                        <!-- Left Lens QR Overlay (124x124 centred with 4-module white lens margin) -->
-                        <div
-                            class="absolute left-[18.95%] top-[28.30%] w-[16.32%] h-[46.79%] flex items-center justify-center">
-                            <img src="assets/qr-ios.png" alt="Scan to download Squinted on iOS App Store"
-                                class="w-full h-full object-contain" />
-                        </div>
-
-                        <!-- Right Lens QR Overlay (124x124 centred with 4-module white lens margin) -->
-                        <div
-                            class="absolute left-[64.74%] top-[28.30%] w-[16.32%] h-[46.79%] flex items-center justify-center">
-                            <img src="assets/qr-android.png" alt="Scan to download Squinted on Google Play"
-                                class="w-full h-full object-contain" />
-                        </div>
-                    </div>
-
-                    <!-- Store Action Buttons Aligned Beneath Lenses -->
-                    <div class="grid grid-cols-2 gap-4 sm:gap-12 w-full max-w-[630px] pt-4">
-                        <div class="flex flex-col items-center space-y-2">
-                            <span class="text-xs text-white/80 font-medium">iPhone</span>
-                            <a href="https://apps.apple.com/gb/app/squinted/id6789582674" target="_blank" rel="noopener noreferrer"
-                                class="w-full max-w-[180px] flex items-center justify-center gap-2 bg-charcoal text-white px-4 py-2.5 rounded-full font-semibold shadow-md hover:bg-white hover:text-charcoal transition duration-300 text-xs sm:text-sm">
-                                <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
-                                    <path
-                                        d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.14 1.85-1.01 2.95 1.08.08 2.16-.52 2.83-1.33z" />
-                                </svg>
-                                App Store
-                            </a>
-                        </div>
-
-                        <div class="flex flex-col items-center space-y-2">
-                            <span class="text-xs text-white/80 font-medium">Android</span>
-                            <a href="https://play.google.com/store/apps/details?id=com.squinted.app" target="_blank" rel="noopener noreferrer"
-                                class="w-full max-w-[180px] flex items-center justify-center gap-2 bg-charcoal text-white px-4 py-2.5 rounded-full font-semibold shadow-md hover:bg-white hover:text-charcoal transition duration-300 text-xs sm:text-sm">
-                                <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
-                                    <path
-                                        d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z" />
-                                </svg>
-                                Google Play
-                            </a>
-                        </div>
-                    </div>
+                <!-- Centered Pre-Launch Email Capture Form -->
+                <div class="pt-4 max-w-md mx-auto">
+                    <!-- Update just the form tags inside Section 5 -->
+                    <form action="https://formspree.io/f/xqeoeepe" method="POST"
+                        class="flex flex-col sm:flex-row gap-3">
+                        <input type="email" name="email" placeholder="Enter your email address" required
+                            class="px-5 py-3.5 rounded-full border border-white/10 bg-white text-charcoal text-sm focus:outline-none focus:ring-2 focus:ring-charcoal w-full shadow-sm placeholder:text-stone-400" />
+                        <button type="submit"
+                            class="bg-charcoal text-white px-8 py-3.5 rounded-full font-semibold shadow-md hover:bg-white hover:text-charcoal transition duration-300 text-sm whitespace-nowrap">
+                            Join the Waitlist
+                        </button>
+                    </form>
                 </div>
             </div>
         </section>
@@ -648,14 +547,14 @@
                             Asked Questions (FAQ)</a></li>
                     <li><a href="help.html" class="text-stone-300 hover:text-sageGreen font-medium transition">Help
                             Hub</a></li>
-                    <li><a href="legal.html" class="text-stone-400 hover:text-white transition">Legal &amp; Compliance
+                    <li><a href="legal.html" class="text-stone-400 hover:text-white transition">Legal & Compliance
                             Hub</a></li>
                 </ul>
             </div>
 
             <!-- Column 3: Support & Company ID -->
             <div>
-                <p class="text-white font-semibold mb-3">Support &amp; Company</p>
+                <p class="text-white font-semibold mb-3">Support & Company</p>
                 <ul class="space-y-2 text-xs">
                     <li>Contact Us: <a href="mailto:hello@squinted.co.uk"
                             class="text-sageGreen hover:underline">hello@squinted.co.uk</a></li>
